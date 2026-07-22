@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>巴黎旅游地图</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Paris Travel Guide</p>
+          <h1>巴黎旅游地图</h1>
+          <p class="subtitle">
+            浏览餐厅、酒吧、热门景点与博物馆，查看价格、营业时间和推荐理由。
+          </p>
+        </div>
+      </header>
+
+      <section class="controls">
+        <input id="searchInput" type="text" placeholder="搜索餐厅、景点或酒吧..." />
+        <select id="categoryFilter">
+          <option value="all">全部类型</option>
+          <option value="restaurant">餐厅</option>
+          <option value="bar">酒吧</option>
+          <option value="attraction">热门景区</option>
+          <option value="museum">博物馆</option>
+        </select>
+      </section>
+
+      <main class="content-grid">
+        <aside class="panel list-panel">
+          <div class="panel-header">
+            <h2>推荐地点</h2>
+            <span id="resultCount">0</span>
+          </div>
+          <div id="placeList" class="place-list"></div>
+        </aside>
+
+        <section class="panel map-panel">
+          <div id="map"></div>
+          <div id="detailCard" class="detail-card hidden"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
